@@ -64,5 +64,5 @@ GitHub: https://github.com/sanket143/MSTC-WoC-Apcan
 
 Screenshots
 
-![Screenshot 1](./screenshots/image1.png)
-![Screenshot 2](./screenshots/image2.png)
+![Screenshot 1](https://raw.githubusercontent.com/sanket143/MSTC-WoC-Apcan/master/screenshots/image1.png)
+![Screenshot 2](https://raw.githubusercontent.com/sanket143/MSTC-WoC-Apcan/master/screenshots/image2.png)

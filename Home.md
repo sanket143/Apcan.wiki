@@ -40,7 +40,7 @@ GitHub: https://github.com/sanket143/MSTC-WoC-Apcan
 
 4. **Idea**
 
-   - Open Link in webbrowser on link
+   - Open Link in webbrowser on click
 
    - Search Engine for DA-IICT Intranet
 

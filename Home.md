@@ -21,7 +21,7 @@ GitHub: https://github.com/sanket143/MSTC-WoC-Apcan
 2. **Implemented**
 
    - Graphical Interface for Apcan in Tkinter
-     - Have Keyword Entry boy
+     - Have Keyword Entry box
      - Search Button
      - Quit Button
      - Link list log space
